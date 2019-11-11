@@ -1,2 +1,1 @@
 [Quantitative ethnobotany analysis with ethnobotanyR](https://cran.r-project.org/web/packages/ethnobotanyR/vignettes/ethnobotanyr_vignette.html) 
-[ethnobotanyR CRAN](https://cran.r-project.org/web/packages/ethnobotanyR/index.html)
